@@ -1232,56 +1232,64 @@ section {
         transition-duration: 0.01ms !important;
     }
 }
-/* LK THREADS - SMALL ASSISTANT AVATAR */
+/* LK THREADS - COMPACT ASSISTANT AVATAR */
 
 .lk-drummer {
     position: relative;
-    width: 42px;
-    height: 42px;
+    width: 38px;
+    height: 38px;
+    min-width: 38px;
     display: flex;
     align-items: center;
     justify-content: center;
     margin: 0;
     background: #fff;
-    border: 2px solid #c6a45b;
+    border: 1.5px solid #c6a45b;
     border-radius: 50%;
     overflow: hidden;
 }
 
 .lk-drummer-head {
-    width: 19px;
-    height: 19px;
-    background: #d6a66c;
-    border-radius: 50%;
     position: absolute;
-    top: 4px;
-    left: 10px;
+    width: 15px;
+    height: 15px;
+    top: 5px;
+    left: 11px;
+    background: #d6a66c;
     border: 1px solid #28211c;
+    border-radius: 50%;
 }
 
 .lk-drummer-body {
     position: absolute;
-    width: 23px;
-    height: 17px;
-    background: #987431;
-    border-radius: 9px 9px 5px 5px;
-    top: 23px;
+    width: 21px;
+    height: 13px;
+    top: 22px;
     left: 8px;
+    background: #987431;
+    border-radius: 8px 8px 4px 4px;
 }
 
-.lk-drummer-arm {
-    display: none;
+.lk-drummer-arm,
+.lk-drumstick,
+.drum-stick,
+.drummer-face {
+    display: none !important;
 }
 
-.lk-drumstick {
-    display: none;
+/* SMALL FLOATING ASSISTANT BUTTON */
+
+.lk-assistant-launcher {
+    width: 58px;
+    height: 58px;
+    padding: 0;
+    justify-content: center;
+    border-radius: 50%;
 }
-/* MOBILE VIDEO SIZE */
-@media (max-width: 768px) {
-    .home-feature-video {
-        height: 70vh;
-        min-height: 420px;
-    }
+
+.lk-assistant-launcher .lk-drummer {
+    width: 38px;
+    height: 38px;
 }
 /* ZACKORA DEVELOPER CREDIT */
 .developer-credit {
