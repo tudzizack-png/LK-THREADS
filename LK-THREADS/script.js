@@ -1005,11 +1005,49 @@ document.addEventListener("DOMContentLoaded", function () {
 
     if (!launcher || !chatWindow || !chatForm) return;
 
-    launcher.addEventListener("click", function () {
-        chatWindow.classList.toggle("active");
-        chatInput.focus();
-    });
+   // =====================================
+// PREMIUM TWO-TAP ASSISTANT INTERACTION
+// =====================================
 
+let assistantTapCount = 0;
+let assistantTapTimer;
+
+launcher.addEventListener("click", function () {
+
+    if (chatWindow.classList.contains("active")) {
+        return;
+    }
+
+    assistantTapCount++;
+
+    if (assistantTapCount === 1) {
+
+        // First tap: thumbs-up reaction
+        launcher.classList.add("show-thumbs-up");
+
+        setTimeout(function () {
+            launcher.classList.remove("show-thumbs-up");
+        }, 1200);
+
+        assistantTapTimer = setTimeout(function () {
+            assistantTapCount = 0;
+        }, 3000);
+
+    } else if (assistantTapCount === 2) {
+
+        // Second tap: open assistant
+        clearTimeout(assistantTapTimer);
+
+        assistantTapCount = 0;
+
+        chatWindow.classList.add("active");
+
+        if (chatInput) {
+            chatInput.focus();
+        }
+    }
+
+});
     closeButton.addEventListener("click", function () {
         chatWindow.classList.remove("active");
     });
