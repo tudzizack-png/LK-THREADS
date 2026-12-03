@@ -1538,3 +1538,36 @@ section {
         animation: none;
     }
 }
+/* =====================================
+   LK THREADS - CHRISTMAS CONFETTI
+===================================== */
+
+.christmas-confetti {
+    position: fixed;
+    top: -20px;
+    z-index: 99999;
+    width: 9px;
+    height: 13px;
+    pointer-events: none;
+    animation: christmasConfettiFall 2.8s ease-out forwards;
+}
+
+@keyframes christmasConfettiFall {
+    0% {
+        transform: translateY(0) rotate(0deg);
+        opacity: 1;
+    }
+
+    100% {
+        transform: translateY(105vh) rotate(900deg);
+        opacity: 0;
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .christmas-confetti {
+        display: none;
+        animation: none;
+    }
+}
+
