@@ -1421,3 +1421,120 @@ section {
     object-fit: cover;
     display: block;
 }
+/* =====================================
+   LK THREADS - CHRISTMAS ELEGANCE
+===================================== */
+
+/* CHRISTMAS COLOURS */
+:root {
+    --christmas-green: #174b36;
+    --christmas-red: #a52d32;
+    --christmas-gold: #c5a05a;
+}
+
+/* TOP LEFT LOGO DECORATION */
+.christmas-logo {
+    position: relative;
+    display: inline-block;
+}
+
+.christmas-logo::after {
+    content: "✦ ❄";
+    position: absolute;
+    top: -13px;
+    right: -19px;
+    color: var(--christmas-gold);
+    font-size: 15px;
+    letter-spacing: 3px;
+    pointer-events: none;
+}
+
+/* SHOPPING BAG CHRISTMAS BELL */
+.christmas-cart {
+    position: relative;
+}
+
+.christmas-cart::after {
+    content: "🔔";
+    position: absolute;
+    top: -13px;
+    right: -12px;
+    font-size: 15px;
+    transform: rotate(15deg);
+    pointer-events: none;
+}
+
+/* HOMEPAGE LK CHRISTMAS ORNAMENT */
+.christmas-lk {
+    position: relative;
+    display: inline-block;
+}
+
+.christmas-lk::before {
+    content: "🎅";
+    position: absolute;
+    top: -38px;
+    right: -22px;
+    font-size: 29px;
+    transform: rotate(15deg);
+}
+
+.christmas-lk::after {
+    content: "✦";
+    position: absolute;
+    top: 5px;
+    left: -25px;
+    color: var(--christmas-gold);
+    font-size: 24px;
+}
+
+/* AI ASSISTANT SANTA HAT */
+.christmas-assistant {
+    position: fixed;
+}
+
+.christmas-assistant::before {
+    content: "🎅";
+    position: absolute;
+    top: -23px;
+    left: -8px;
+    font-size: 27px;
+    z-index: 5;
+    transform: rotate(-18deg);
+    pointer-events: none;
+}
+
+/* FESTIVE CHAT HEADER */
+.lk-chat-header {
+    background: linear-gradient(
+        120deg,
+        var(--christmas-green),
+        #236044
+    );
+    color: #fff;
+}
+
+.lk-chat-header h3 {
+    color: #fff;
+}
+
+.lk-online-status {
+    color: #e5d2a5;
+}
+
+/* FESTIVE CHAT FOOTER */
+.lk-chat-footer {
+    border-top: 1px solid rgba(197, 160, 90, 0.35);
+}
+
+/* RED AND GOLD FESTIVE ACCENTS */
+.lk-chat-window {
+    border: 1px solid var(--christmas-gold);
+}
+
+/* RESPECT REDUCED MOTION */
+@media (prefers-reduced-motion: reduce) {
+    .christmas-assistant {
+        animation: none;
+    }
+}
