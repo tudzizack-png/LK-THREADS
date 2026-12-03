@@ -1220,5 +1220,60 @@ document.addEventListener("DOMContentLoaded", function () {
             sendMessage(button.dataset.message);
         });
     });
+    /* =====================================
+   LK THREADS - CHRISTMAS WELCOME
+===================================== */
+
+(function () {
+    if (sessionStorage.getItem("lkChristmasCelebration")) {
+        return;
+    }
+
+    if (window.matchMedia("(prefers-reduced-motion: reduce)").matches) {
+        return;
+    }
+
+    sessionStorage.setItem("lkChristmasCelebration", "shown");
+
+    const colours = [
+        "#b28a43",
+        "#174b36",
+        "#a52d32",
+        "#e4d2a8",
+        "#ffffff"
+    ];
+
+    function launchChristmasConfetti() {
+        for (let i = 0; i < 65; i++) {
+            const piece = document.createElement("span");
+
+            piece.className = "christmas-confetti";
+
+            piece.style.left = Math.random() * 100 + "vw";
+            piece.style.backgroundColor =
+                colours[Math.floor(Math.random() * colours.length)];
+
+            piece.style.animationDelay = Math.random() * 0.8 + "s";
+            piece.style.animationDuration =
+                (2.2 + Math.random() * 1.2) + "s";
+
+            document.body.appendChild(piece);
+
+            setTimeout(function () {
+                piece.remove();
+            }, 4500);
+        }
+    }
+
+    if (document.readyState === "loading") {
+        document.addEventListener(
+            "DOMContentLoaded",
+            launchChristmasConfetti,
+            { once: true }
+        );
+    } else {
+        launchChristmasConfetti();
+    }
+})();
 
 });
