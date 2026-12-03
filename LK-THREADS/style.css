@@ -1309,3 +1309,97 @@ section {
 .developer-credit a:hover {
     color: #8c6b32;
 }
+/* =====================================
+   LK THREADS - PREMIUM COLLECTION CARDS
+===================================== */
+
+.collection-card {
+    min-height: 320px;
+    padding: 35px;
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    border: none;
+    color: #fff;
+    isolation: isolate;
+}
+
+.collection-card::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background: linear-gradient(
+        to top,
+        rgba(20, 16, 12, 0.85),
+        rgba(20, 16, 12, 0.08)
+    );
+    z-index: -1;
+}
+
+.collection-card::after {
+    display: none;
+}
+
+/* CLOTHING */
+
+.clothing-card {
+    background-image: url("images/CASUAL_WEAR/photo_2026-12-01_12-45-17.jpg");
+}
+
+/* LEATHER FOOTWEAR */
+
+.footwear-card {
+    background-image: url("images/LEATHER_FOOTWEAR/photo_2026-12-01_12-41-56.jpg");
+}
+
+/* EVERYDAY SLIDES */
+
+.slides-card {
+    background-image: url("images/EVERYDAY_SLIDES/photo_2026-12-01_12-44-39.jpg");
+}
+
+/* HEADWEAR & ACCESSORIES */
+
+.accessories-card {
+    background-image: url("images/HEADWEAR_&_ACCESSORIES/photo_2026-12-01_12-46-21.jpg");
+}
+
+/* COLLECTION TEXT */
+
+.collection-number {
+    color: #fff;
+    z-index: 2;
+}
+
+.collection-info {
+    z-index: 2;
+    color: #fff;
+}
+
+.collection-info h3 {
+    color: #fff;
+}
+
+.collection-info p {
+    color: rgba(255, 255, 255, 0.85);
+}
+
+.collection-info span {
+    color: #f0d49b;
+}
+
+/* HOVER EFFECT */
+
+.collection-card:hover {
+    box-shadow: 0 15px 35px rgba(0, 0, 0, 0.18);
+    background-size: cover;
+}
+
+/* MOBILE */
+
+@media (max-width: 600px) {
+    .collection-card {
+        min-height: 260px;
+        padding: 25px;
+    }
+}
