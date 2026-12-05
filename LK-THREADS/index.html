@@ -294,12 +294,6 @@
     </p>
 
 </footer>
-<!-- CHRISTMAS SANTA FLYOVER -->
-<div id="lkSantaFlyover" class="lk-santa-flyover" aria-hidden="true">
-    <div class="lk-reindeer">🦌 🦌 🦌 🦌 🦌 🦌 🦌 🦌</div>
-    <div class="lk-sleigh">🎅 🛷 🎁 🎁 🎁</div>
-    <div class="lk-sleigh-sparkles">✨ ⭐ ✨ ⭐ ✨</div>
-</div>
 
     <!-- SHOPPING CART -->
     <div class="cart-overlay" id="cartOverlay"></div>
@@ -413,6 +407,153 @@
     <span class="lk-reindeer">🦌🦌🦌🦌🦌🦌🦌🦌</span>
     <span class="lk-sleigh">🎅🛷🎁</span>
     <span class="lk-sleigh-sparkles">✦ ✧ ✦ ✧</span>
+</div>
+    <!-- LK THREADS CHRISTMAS FLYOVER -->
+<div class="lk-christmas-flight" aria-hidden="true">
+    <svg class="lk-christmas-scene"
+         viewBox="0 0 1200 430"
+         xmlns="http://www.w3.org/2000/svg">
+
+        <defs>
+            <linearGradient id="santaRed" x2="0" y2="1">
+                <stop offset="0" stop-color="#ff5252"/>
+                <stop offset="1" stop-color="#a90018"/>
+            </linearGradient>
+
+            <linearGradient id="sleighGold" x2="0" y2="1">
+                <stop offset="0" stop-color="#ffe69a"/>
+                <stop offset="1" stop-color="#a66b12"/>
+            </linearGradient>
+
+            <g id="reindeer">
+                <!-- Body -->
+                <ellipse cx="50" cy="75" rx="31" ry="17" fill="#925329"/>
+                <ellipse cx="76" cy="61" rx="13" ry="19"
+                         transform="rotate(-20 76 61)" fill="#a96836"/>
+
+                <!-- Head -->
+                <ellipse cx="84" cy="42" rx="12" ry="16"
+                         transform="rotate(-20 84 42)" fill="#a96836"/>
+                <ellipse cx="91" cy="49" rx="9" ry="5" fill="#f1d1a9"/>
+                <circle cx="87" cy="39" r="2.5" fill="#17120e"/>
+                <circle cx="97" cy="49" r="3.5" fill="#d62b30"/>
+
+                <!-- Antlers -->
+                <path d="M80 28 Q68 13 72 2 M72 13 L60 9 M73 17 L84 7
+                         M91 29 Q103 12 100 2 M100 13 L112 9"
+                      fill="none" stroke="#d8b17a"
+                      stroke-width="5" stroke-linecap="round"/>
+
+                <!-- Legs -->
+                <path d="M32 87 L27 119 L34 123
+                         M47 89 L48 120 L55 123
+                         M67 86 L76 116 L82 119
+                         M81 80 L94 108 L101 109"
+                      fill="none" stroke="#75401f"
+                      stroke-width="7" stroke-linecap="round"/>
+
+                <!-- Harness -->
+                <path d="M20 66 Q48 53 75 64"
+                      fill="none" stroke="#d8b34e" stroke-width="3"/>
+            </g>
+        </defs>
+
+        <!-- Eight reindeer -->
+        <g>
+            <use href="#reindeer" x="0" y="80"/>
+            <use href="#reindeer" x="105" y="80"/>
+            <use href="#reindeer" x="210" y="80"/>
+            <use href="#reindeer" x="315" y="80"/>
+            <use href="#reindeer" x="420" y="80"/>
+            <use href="#reindeer" x="525" y="80"/>
+            <use href="#reindeer" x="630" y="80"/>
+            <use href="#reindeer" x="735" y="80"/>
+        </g>
+
+        <!-- Reindeer harness -->
+        <path d="M15 185 L850 185"
+              stroke="#e5bd57" stroke-width="3" fill="none"/>
+
+        <!-- Sleigh runners -->
+        <path d="M830 340 Q930 390 1080 335 Q1110 320 1140 330"
+              stroke="#f5ce69" stroke-width="12"
+              fill="none" stroke-linecap="round"/>
+
+        <path d="M850 315 Q940 350 1080 310"
+              stroke="#a66b12" stroke-width="8"
+              fill="none"/>
+
+        <!-- Sleigh body -->
+        <path d="M850 240 Q930 205 1020 225
+                 L1135 280 Q1100 330 1010 325
+                 L880 295 Q845 280 850 240Z"
+              fill="url(#sleighGold)"
+              stroke="#ffe7a2" stroke-width="6"/>
+
+        <!-- Sleigh decoration -->
+        <path d="M875 272 Q990 305 1110 285"
+              stroke="#9c171d" stroke-width="9" fill="none"/>
+
+        <!-- Christmas gifts -->
+        <rect x="985" y="188" width="48" height="43"
+              rx="5" fill="#c82035"/>
+        <rect x="1040" y="197" width="55" height="38"
+              rx="5" fill="#167b4c"/>
+        <path d="M1009 188 V231 M985 208 H1033
+                 M1067 197 V235 M1040 216 H1095"
+              stroke="#f5d36c" stroke-width="6"/>
+
+        <!-- Santa's body -->
+        <ellipse cx="950" cy="205" rx="49" ry="57"
+                 fill="url(#santaRed)"/>
+
+        <!-- Santa's belt -->
+        <path d="M912 224 Q950 240 989 220"
+              stroke="#211b16" stroke-width="12" fill="none"/>
+        <rect x="941" y="222" width="19" height="16"
+              rx="3" fill="#f4d16c"/>
+
+        <!-- Santa's head -->
+        <circle cx="951" cy="128" r="34" fill="#f1bd91"/>
+        <path d="M922 140 Q951 175 980 140
+                 Q977 177 951 180 Q925 173 922 140"
+              fill="#fff" />
+        <path d="M928 124 Q951 105 976 124"
+              stroke="#fff" stroke-width="13" fill="none"
+              stroke-linecap="round"/>
+
+        <!-- Santa's hat -->
+        <path d="M920 112 Q925 52 981 93 L985 112Z"
+              fill="#d71932"/>
+        <path d="M920 110 Q950 98 984 111"
+              stroke="#fff" stroke-width="12"
+              stroke-linecap="round"/>
+        <circle cx="981" cy="91" r="11" fill="#fff"/>
+
+        <!-- Santa's raised waving arm -->
+        <path d="M982 185 Q1010 150 1025 105"
+              stroke="#d71932" stroke-width="24"
+              stroke-linecap="round" fill="none"/>
+        <circle cx="1027" cy="99" r="14" fill="#f1bd91"/>
+
+        <!-- Santa's other arm -->
+        <path d="M912 185 Q886 220 900 244"
+              stroke="#d71932" stroke-width="22"
+              stroke-linecap="round" fill="none"/>
+
+        <!-- Ho ho ho -->
+        <text x="830" y="55" fill="#fff"
+              font-size="27" font-weight="bold">
+            HO HO HO!
+        </text>
+
+        <!-- Sparkles -->
+        <g fill="#b9e7ff">
+            <path d="M790 280 l8 18 18 8 -18 8 -8 18 -8 -18 -18 -8 18 -8Z"/>
+            <path d="M740 320 l5 12 12 5 -12 5 -5 12 -5 -12 -12 -5 12 -5Z"/>
+            <path d="M1130 170 l6 15 15 6 -15 6 -6 15 -6 -15 -15 -6 15 -6Z"/>
+        </g>
+    </svg>
 </div>
 </body>
 </html>
