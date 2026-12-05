@@ -1570,4 +1570,119 @@ section {
         animation: none;
     }
 }
+/* =====================================
+   LK THREADS - CHRISTMAS SANTA FLYOVER
+===================================== */
 
+.lk-santa-flyover {
+    position: fixed;
+    top: 15%;
+    left: 0;
+    width: max-content;
+    z-index: 99998;
+    display: flex;
+    align-items: center;
+    gap: 18px;
+    white-space: nowrap;
+    pointer-events: none;
+    opacity: 0;
+    animation: lkSantaJourney 12s ease-in-out 1s 1 forwards;
+}
+
+.lk-reindeer {
+    font-size: clamp(35px, 5vw, 65px);
+    letter-spacing: -12px;
+    display: inline-block;
+    animation: lkReindeerBounce 0.45s ease-in-out infinite alternate;
+}
+
+.lk-sleigh {
+    font-size: clamp(45px, 6vw, 78px);
+    display: inline-block;
+    filter: drop-shadow(0 5px 8px rgba(0, 0, 0, 0.2));
+}
+
+.lk-sleigh-sparkles {
+    font-size: 30px;
+    letter-spacing: 8px;
+    color: #3b9cff;
+    filter: drop-shadow(0 0 8px #55aaff);
+}
+
+@keyframes lkSantaJourney {
+    0% {
+        transform: translateX(-110%);
+        opacity: 0;
+    }
+
+    8% {
+        opacity: 1;
+    }
+
+    90% {
+        opacity: 1;
+    }
+
+    100% {
+        transform: translateX(110vw);
+        opacity: 0;
+    }
+}
+
+@keyframes lkReindeerBounce {
+    from {
+        transform: translateY(-3px);
+    }
+
+    to {
+        transform: translateY(4px);
+    }
+}
+
+/* CHRISTMAS CONFETTI BURST */
+
+body::after {
+    content: "";
+    position: fixed;
+    inset: 0;
+    z-index: 99997;
+    pointer-events: none;
+    opacity: 0;
+    background-image:
+        radial-gradient(circle, #e63946 3px, transparent 4px),
+        radial-gradient(circle, #2e9d65 3px, transparent 4px),
+        radial-gradient(circle, #f5c542 3px, transparent 4px),
+        radial-gradient(circle, #368be8 3px, transparent 4px),
+        radial-gradient(circle, #ffffff 3px, transparent 4px);
+    background-size: 75px 85px, 95px 105px, 65px 75px, 110px 90px, 85px 100px;
+    background-position: 0 0, 30px 20px, 15px 40px, 50px 10px, 70px 60px;
+    animation: lkChristmasBurst 2.5s ease-out 1 forwards;
+}
+
+@keyframes lkChristmasBurst {
+    0% {
+        opacity: 1;
+        transform: translateY(-15px);
+    }
+
+    70% {
+        opacity: 0.9;
+    }
+
+    100% {
+        opacity: 0;
+        transform: translateY(35px);
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .lk-santa-flyover,
+    .lk-reindeer {
+        animation: none;
+        opacity: 0;
+    }
+
+    body::after {
+        display: none;
+    }
+}
