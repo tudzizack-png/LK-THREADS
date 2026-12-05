@@ -1686,3 +1686,65 @@ body::after {
         display: none;
     }
 }
+/* =====================================
+   LK THREADS - 3D-STYLE SANTA FLYOVER
+===================================== */
+
+.lk-christmas-flight {
+    position: fixed;
+    top: 5%;
+    left: 0;
+    width: min(1100px, 100vw);
+    z-index: 9990;
+    pointer-events: none;
+    opacity: 0;
+    transform: translate(-110%, 45vh);
+    animation: lkSantaDiagonalFlight 13s cubic-bezier(.35,.05,.65,.95) 1s 1 forwards;
+}
+
+.lk-christmas-scene {
+    display: block;
+    width: 100%;
+    height: auto;
+    overflow: visible;
+    filter: drop-shadow(0 12px 15px rgba(0, 0, 0, .22));
+}
+
+@keyframes lkSantaDiagonalFlight {
+    0% {
+        opacity: 0;
+        transform: translate(-110%, 45vh) rotate(-5deg);
+    }
+
+    8% {
+        opacity: 1;
+    }
+
+    50% {
+        transform: translate(0, 5vh) rotate(-3deg);
+        opacity: 1;
+    }
+
+    90% {
+        opacity: 1;
+    }
+
+    100% {
+        opacity: 0;
+        transform: translate(110vw, -45vh) rotate(-5deg);
+    }
+}
+
+@media (max-width: 600px) {
+    .lk-christmas-flight {
+        width: 950px;
+        max-width: none;
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .lk-christmas-flight {
+        animation: none;
+        display: none;
+    }
+}
